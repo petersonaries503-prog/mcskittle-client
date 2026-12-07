@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "mcskittle",
+  "version": "${version}",
+  "name": "McSkittle Client",
+  "description": "Taste the rainbow. A colorful client-side HUD and utility mod.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.mcskittle.McSkittleClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
